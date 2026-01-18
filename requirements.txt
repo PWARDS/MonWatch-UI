@@ -1,0 +1,8 @@
+PySide6
+Pillow
+tifffile
+numpy
+numpy
+boto3
+botocore
+satpy
